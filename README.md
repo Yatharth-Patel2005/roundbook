@@ -2,6 +2,8 @@
 
 Roundbook helps a small workshop answer three questions at shift change. Which machines need attention? Who owns each check? What did the technician find?
 
+![Illustration of a workshop inspection with sample data](preview.svg)
+
 ## Try an inspection
 
 1. Open the sample board and choose a machine. Set a due date and assign a technician.
