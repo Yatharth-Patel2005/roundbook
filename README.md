@@ -1,5 +1,7 @@
 # Roundbook
 
+**Try a two-person handoff** · Have one workspace member assign a check and a second member record the finding. Reopen the card as the first member to verify the saved result.
+
 Roundbook helps a small workshop answer three questions at shift change. Which machines need attention? Who owns each check? What did the technician find?
 
 ![Illustration of a workshop inspection with sample data](preview.svg)
