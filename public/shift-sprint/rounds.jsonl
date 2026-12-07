@@ -1,0 +1,1 @@
+{"number":1,"pack":"Opening shift","jobs":[{"asset":"Tool cart","zone":"Annex","due":10,"check":3,"walk":6},{"asset":"Packing station","zone":"Annex","due":29,"check":17,"walk":5},{"asset":"Test bench","zone":"West bay","due":27,"check":19,"walk":2}]}
