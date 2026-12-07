@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/shift-sprint.yml'
+      - 'release/shift-sprint-date.txt'
 
 permissions:
   contents: write
