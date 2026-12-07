@@ -1,2 +1,3 @@
 {"number":1,"pack":"Opening shift","jobs":[{"asset":"Tool cart","zone":"Annex","due":10,"check":3,"walk":6},{"asset":"Packing station","zone":"Annex","due":29,"check":17,"walk":5},{"asset":"Test bench","zone":"West bay","due":27,"check":19,"walk":2}]}
 {"number":2,"pack":"Opening shift","jobs":[{"asset":"Dust collector","zone":"Tool room","due":22,"check":13,"walk":5},{"asset":"Tool cart","zone":"North bay","due":25,"check":16,"walk":6},{"asset":"CNC mill","zone":"Tool room","due":14,"check":5,"walk":1}]}
+{"number":3,"pack":"Opening shift","jobs":[{"asset":"Packing station","zone":"East bay","due":25,"check":14,"walk":5},{"asset":"Belt conveyor","zone":"Annex","due":31,"check":17,"walk":5},{"asset":"Air compressor","zone":"Annex","due":20,"check":16,"walk":2}]}
